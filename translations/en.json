@@ -1,0 +1,507 @@
+{
+  "meta": {
+    "title": "Ona i On | Restaurant",
+    "description": "Ona i On — for the love of people and food. All-day breakfast na Jeżycach, Kraszewskiego 9, Poznań."
+  },
+  "a11y": {
+    "skipLink": "Skip to content",
+    "logoHome": "Ona i On home",
+    "navPrimary": "Primary",
+    "navMobileLabel": "Menu",
+    "highlights": "Highlights",
+    "visitSection": "Visit us",
+    "galleryRegion": "Ona i On gallery",
+    "galleryPhotos": "Photos",
+    "foodGalleryScroller": "Scrollable food gallery",
+    "galleryDots": "Photo indicators",
+    "langSwitch": "Language"
+  },
+  "nav": {
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "about": "About",
+    "testimonials": "Reviews",
+    "location": "Location",
+    "contact": "Contact",
+    "reserve": "Reserve"
+  },
+  "lang": {
+    "pl": "PL",
+    "en": "EN"
+  },
+  "hero": {
+    "eyebrow": "with love for people and food",
+    "subtitle": "Restaurant",
+    "lead": "Breakfast served all day",
+    "ctaMenu": "See menu",
+    "ctaReserve": "Book online",
+    "heroImageAlt": "Ona i On restaurant interior na Jeżycach"
+  },
+  "intro": {
+    "title": "From morning to evening",
+    "lead": "All-day breakfast, seasonal plates and specialty coffee — honest food made with heart.",
+    "feature1": "Breakfast all day",
+    "feature2": "Vegetarian & seasonal options",
+    "feature3": "Coffee, tea & cocktails",
+    "script": "Come by for breakfast!",
+    "photoAlt": "Breakfast and drinks at Ona i On",
+    "locationTitle": "Jeżyce",
+    "mapCta": "View on map"
+  },
+  "classics": {
+    "title": "Our classics",
+    "cta": "Full menu",
+    "tapasTitle": "Tapas & plates",
+    "tapasDesc": "For sharing and unhurried meals.",
+    "tapasAlt": "Tapas plate at Ona i On",
+    "wafflesTitle": "Waffles",
+    "wafflesDesc": "Sweet, crisp and perfect with coffee.",
+    "wafflesAlt": "Waffles with toppings",
+    "burgerTitle": "Breakfast burgers",
+    "burgerDesc": "Juicy, bold and generously stacked.",
+    "burgerAlt": "Breakfast burger",
+    "breakfastTitle": "All-day breakfast",
+    "breakfastDesc": "From morning espresso to late brunch.",
+    "breakfastAlt": "Breakfast and beverages",
+    "teaTitle": "Seasonal teas",
+    "teaDesc": "Warm infusions for cooler days.",
+    "teaAlt": "Seasonal tea service"
+  },
+  "highlight": {
+    "breakfastTitle": "Breakfast",
+    "breakfastBody": "Toast, eggs and savoury plates for a slow start — served daily until 2 p.m.",
+    "brunchTitle": "Brunch",
+    "brunchBody": "Warm dishes and seasonal flavours — perfect when you want to linger.",
+    "coffeeTitle": "Coffee",
+    "coffeeBody": "Espresso, pour-over and milk classics — roasted and brewed with balance."
+  },
+  "menu": {
+    "eyebrow": "Breakfast · lunch · drinks",
+    "title": "Menu",
+    "lead": "Breakfast and lunch served all day.",
+    "catAllDay": "BREAKFAST AND LUNCH ALL DAY",
+    "catBreakfast": "BREAKFAST",
+    "catLunch": "LUNCH",
+    "catDrinks": "HOT & COLD DRINKS",
+    "catCoffee": "COFFEE",
+    "catTea": "TEA",
+    "catCold": "COLD DRINKS",
+    "catMatcha": "MATCHA",
+    "catBeer": "BEER & CRAFT",
+    "serviceNote": "Breakfast and lunch are served all day — ask our team about the current menu.",
+    "breakfast": {
+      "jezyckie": {
+        "name": "JEŻYCKIE ŚNIADANIE",
+        "price": "39 PLN",
+        "desc": "scrambled eggs (with butter / bacon / tomatoes), cottage cheese, yellow cheese, salad, bread, butter"
+      },
+      "english": {
+        "name": "ENGLISH BREAKFAST",
+        "price": "44 PLN",
+        "desc": "fried eggs, frankfurters, bacon, baked beans, oyster mushrooms, grilled tomato, bread, butter"
+      },
+      "toast": {
+        "name": "TOST JEŻYCKI",
+        "price": "42 PLN",
+        "desc": "bread, sauerkraut, sos jeżycki, cheddar, bacon or ham"
+      },
+      "schiacciata_mushroom": {
+        "name": "SCHIACCIATA WITH OYSTER MUSHROOMS",
+        "price": "47 PLN",
+        "desc": "ciabatta, pulled oyster mushrooms, red onion chutney, lettuce, pickles, mustard mayo"
+      },
+      "schiacciata_pork": {
+        "name": "SCHIACCIATA WITH PULLED PORK",
+        "price": "44 PLN",
+        "desc": "ciabatta, pulled pork, bacon, onion chutney, lettuce, pickles, mustard mayo"
+      },
+      "shakshuka": {
+        "name": "SHAKSHUKA WITH FETA",
+        "price": "39 PLN",
+        "desc": "eggs, tomato and pepper sauce with garlic and cumin, feta, lettuce, bread, butter"
+      },
+      "pulled_omelette": {
+        "name": "PULLED PORK OMELETTE",
+        "price": "44 PLN",
+        "desc": "3-egg omelette, pulled pork, lettuce, pickles, bread, butter"
+      },
+      "sweet_omelette": {
+        "name": "SWEET OMELETTE WITH FRUIT",
+        "price": "37 PLN",
+        "desc": "3-egg omelette, yogurt, fresh fruit, fruit puree"
+      },
+      "oatmeal": {
+        "name": "OATMEAL",
+        "price": "28 PLN",
+        "desc": "oatmeal, fresh fruit, natural yogurt, extra icing (fruit puree / honey)\nPeanut butter (tablespoon) – 5 PLN · Protein supplement (30 g) – 9 PLN"
+      },
+      "sides": {
+        "name": "Sides",
+        "price": "",
+        "desc": "bread (gluten-free) – 6 PLN · triple bacon – 6 PLN · sausage – 6 PLN · cottage cheese – 7 PLN · avocado – 9 PLN · egg – 3 PLN · mustard/ketchup – 3 PLN"
+      }
+    },
+    "lunch": {
+      "spring_soup": {
+        "name": "SPRING VEGETABLE SOUP",
+        "price": "24 PLN",
+        "desc": "young vegetables, light vegetable broth"
+      },
+      "pork_cutlet": {
+        "name": "PORK CUTLET",
+        "price": "44 PLN",
+        "desc": "classic breaded pork cutlet, potatoes, beets"
+      },
+      "veg_cutlet": {
+        "name": "VEGETARIAN CUTLET",
+        "price": "42 PLN",
+        "desc": "breaded oyster mushrooms, potatoes, beets"
+      },
+      "pulled_pork": {
+        "name": "PULLED PORK",
+        "price": "47 PLN",
+        "desc": "pulled pork, roasted potatoes, pickles, salad"
+      },
+      "cauliflower": {
+        "name": "BREADCRUMBED CAULIFLOWER / CHICKEN WITH GROATS AND VEGETABLES",
+        "price": "36 PLN / 38 PLN",
+        "desc": "bulgur with vegetables, breaded cauliflower or chicken, pickled red onion, sambal mayo, parsley"
+      },
+      "pasta_chicken": {
+        "name": "PASTA WITH ZUCCHINI AND CHICKEN",
+        "price": "44 PLN",
+        "desc": "zucchini and broccoli sauce, chicken, garlic, spinach"
+      },
+      "pasta_tomato": {
+        "name": "PASTA WITH ZUCCHINI AND SUN-DRIED TOMATOES",
+        "price": "38 PLN",
+        "desc": "zucchini and broccoli sauce, sun-dried tomatoes, garlic, spinach"
+      },
+      "burger": {
+        "name": "OYSTER MUSHROOM / CHICKEN BURGER (PANKO)",
+        "price": "49 PLN",
+        "desc": "curry mayo, iceberg lettuce, shallots, chilli"
+      },
+      "mini_burgers": {
+        "name": "MINI BURGERS WITH POTATOES AND KOREAN SAUCE",
+        "price": "49 PLN",
+        "desc": "oyster mushroom / chicken strips / pulled pork — pork, mustard mayo, lettuce, pickles"
+      },
+      "sides": {
+        "name": "Sides",
+        "price": "",
+        "desc": "baked potatoes – 12 PLN · pulled pork – 18 PLN · sauces (60 ml) – 5 PLN"
+      },
+      "cheese_board": {
+        "name": "CHEESE & COLD CUTS BOARD",
+        "price": "65 PLN",
+        "desc": "selection of cheeses and cold cuts, olive oil, olives, bread"
+      },
+      "nachos": {
+        "name": "NACHOS",
+        "price": "15 PLN / 30 PLN",
+        "desc": "standard / large"
+      }
+    },
+    "coffee": {
+      "espresso": {
+        "name": "Espresso",
+        "price": "10 PLN"
+      },
+      "doppio": {
+        "name": "Espresso doppio",
+        "price": "12 PLN"
+      },
+      "macchiato": {
+        "name": "Espresso macchiato",
+        "price": "12 PLN"
+      },
+      "tonic": {
+        "name": "Tonic espresso (250 ml)",
+        "price": "18 PLN"
+      },
+      "orange": {
+        "name": "Orange espresso (250 ml)",
+        "price": "19 PLN"
+      },
+      "barraquito": {
+        "name": "Barraquito (250 ml)",
+        "price": "26 PLN"
+      },
+      "americano": {
+        "name": "Double americano (250 ml)",
+        "price": "14 PLN"
+      },
+      "flatwhite": {
+        "name": "Flat white",
+        "price": "",
+        "desc": "small 250 ml – 17 PLN · large 400 ml – 21 PLN"
+      },
+      "cappuccino": {
+        "name": "Cappuccino",
+        "price": "",
+        "desc": "small 250 ml – 14 PLN · large 400 ml – 17 PLN"
+      },
+      "latte": {
+        "name": "Latte (300 ml)",
+        "price": "15 PLN"
+      },
+      "iced": {
+        "name": "Iced coffee (400 ml)",
+        "price": "19 PLN"
+      }
+    },
+    "tea": {
+      "selection": {
+        "name": "Tea",
+        "price": "14 PLN",
+        "desc": "black, green, white, jasmine, mango-pomegranate, forest fruits, apple pie, orange rooibos, strawberry, mint, mint-mango"
+      },
+      "iced": {
+        "name": "Iced tea",
+        "price": "20 PLN",
+        "desc": "jasmine, mango-pomegranate, forest fruits, apple pie, orange rooibos, strawberry, mint, mint-mango"
+      },
+      "turmeric": {
+        "name": "Turmeric tea",
+        "price": "19 PLN",
+        "desc": "tea, turmeric, lemon, ginger, honey"
+      },
+      "raspberry": {
+        "name": "Raspberry tea",
+        "price": "19 PLN",
+        "desc": "tea, lemon, honey, cinnamon, raspberry purée"
+      }
+    },
+    "infusion": {
+      "her": {
+        "name": "„Her” infusion",
+        "price": "19 PLN",
+        "desc": "turmeric, cinnamon, cloves, dried fruit, elderflower syrup, lime"
+      },
+      "his": {
+        "name": "„His” infusion",
+        "price": "19 PLN",
+        "desc": "ginger, honey, rosemary, lemon juice, orange, lemon"
+      },
+      "raspberry": {
+        "name": "Raspberry infusion",
+        "price": "19 PLN",
+        "desc": "raspberry purée, cardamom, rosemary, orange, honey"
+      },
+      "tamarind": {
+        "name": "Tamarind & chilli infusion",
+        "price": "19 PLN",
+        "desc": "tamarind extract, ginger, lime, chilli, orange, honey"
+      }
+    },
+    "drinks": {
+      "hot_chocolate": {
+        "name": "Hot chocolate with whipped cream",
+        "price": "19 PLN",
+        "desc": "chocolate, marshmallows"
+      },
+      "milk_swap": {
+        "name": "Milk swap",
+        "price": "",
+        "desc": "lactose-free or plant: soy, almond, coconut, oat – 3 PLN · extra foam – 1 PLN"
+      }
+    },
+    "cold": {
+      "perlage_300": {
+        "name": "Sparkling water 300 ml",
+        "price": "10 PLN"
+      },
+      "perlage_700": {
+        "name": "Sparkling water 700 ml",
+        "price": "17 PLN"
+      },
+      "water_300": {
+        "name": "Water (still / sparkling) 300 ml",
+        "price": "8 PLN"
+      },
+      "water_700": {
+        "name": "Water (still / sparkling) 700 ml",
+        "price": "13 PLN"
+      },
+      "coconut": {
+        "name": "Coconut water 330 ml",
+        "price": "16 PLN"
+      },
+      "lemonade": {
+        "name": "Lemonade 400 ml",
+        "price": "20 PLN",
+        "desc": "cucumber-basil, green tea, passion fruit, elderflower, lemon, lychee, rhubarb, raspberry, mango, yuzu"
+      },
+      "juice_fresh": {
+        "name": "Freshly squeezed juice 250 ml",
+        "price": "20 PLN"
+      },
+      "juice": {
+        "name": "Fruit juice 330 ml",
+        "price": "12 PLN",
+        "desc": "apple, orange"
+      },
+      "on_lemon": {
+        "name": "On Lemon",
+        "price": "15 PLN"
+      },
+      "to_nic": {
+        "name": "To Nic",
+        "price": "15 PLN"
+      }
+    },
+    "matcha": {
+      "hot": {
+        "name": "Traditional hot matcha",
+        "price": "17 PLN"
+      },
+      "tonic": {
+        "name": "Matcha tonic",
+        "price": "18 PLN"
+      },
+      "iced": {
+        "name": "Iced matcha",
+        "price": "26 PLN",
+        "desc": "mango, yuzu, pineapple, passion fruit, berries, raspberry"
+      },
+      "lemonade_bb": {
+        "name": "Matcha lemonade blueberry–coconut",
+        "price": "24 PLN",
+        "desc": "matcha, coconut water, blueberry purée"
+      },
+      "lemonade_honey": {
+        "name": "Honey–lime",
+        "price": "19 PLN",
+        "desc": "matcha, water, lime juice, honey"
+      },
+      "lemonade_orange": {
+        "name": "Orange",
+        "price": "19 PLN",
+        "desc": "matcha, fresh orange juice"
+      }
+    },
+    "beer": {
+      "za_miastem": {
+        "name": "Browar Za Miastem 0.5 l",
+        "price": "20 PLN",
+        "desc": "check the fridge and pick your flavour"
+      },
+      "czech": {
+        "name": "Czech beer 0.5 l",
+        "price": "20 PLN"
+      },
+      "cieszyn": {
+        "name": "Cieszyn Lager 0.33 l",
+        "price": "16 PLN"
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Good things only",
+    "title": "Food gallery",
+    "lead": "Breakfast, brunch and coffee — straight from the menu and bar.",
+    "photoDot": "Photo {{n}} of {{total}}",
+    "vibeBreakfast": "Breakfast at Ona i On",
+    "vibeBurger": "Breakfast burger at Ona i On",
+    "vibeDrinks": "Drinks at Ona i On"
+  },
+  "galleryAlt": {
+    "croissant": "Buttery croissant with espresso",
+    "shakshuka": "Shakshuka in a pan",
+    "drink": "Layered iced coffee drink",
+    "figToast": "Breakfast toast topped with fig",
+    "cake": "Slice of cake on a plate",
+    "strawberryCake": "Strawberry cake",
+    "bagel": "Bagel sandwich with fillings and toppings",
+    "twoBeverages": "Two colourful drinks in glasses"
+  },
+  "gallery.capCroissantTitle": "Croissant & espresso",
+  "gallery.capCroissantSub": "Mornings that smell like butter.",
+  "gallery.capShakshukaTitle": "Shakshuka",
+  "gallery.capShakshukaSub": "A warm plate full of aroma.",
+  "gallery.capDrinkTitle": "Cool coffee serve",
+  "gallery.capDrinkSub": "Ice, fruit syrup, espresso.",
+  "gallery.capFigToastTitle": "Fig toast",
+  "gallery.capFigToastSub": "Sweet-savoury morning on crisp bread.",
+  "gallery.capCakeTitle": "Cake from the counter",
+  "gallery.capCakeSub": "A sweet finish to your visit.",
+  "gallery.capStrawberryCakeTitle": "Strawberry cake",
+  "gallery.capStrawberryCakeSub": "Seasonal berries, light sweetness.",
+  "gallery.capBagelTitle": "Breakfast bagel",
+  "gallery.capBagelSub": "Hearty filling with fresh toppings.",
+  "gallery.capTwoBeveragesTitle": "Bar drinks",
+  "gallery.capTwoBeveragesSub": "Bright mixes — perfect for warm days.",
+  "about": {
+    "eyebrow": "Our place",
+    "title": "About us",
+    "tagline": "Cosy · honest · local",
+    "altOwners": "Ona i On owners",
+    "altGuests": "Guests dining at Ona i On",
+    "altOutside": "Ona i On entrance in Jeżyce",
+    "photoDot": "Photo {{n}} of {{total}}"
+  },
+  "testimonials": {
+    "title": "Reviews",
+    "averageScore": "4.8",
+    "scoreSuffix": " out of 5 stars",
+    "basedOn": "Based on ",
+    "reviewCount": "1,524 reviews",
+    "fiveStarsAria": "Rated 5 out of 5 stars",
+    "carouselDots": "Review indicators",
+    "carouselDot": "Review {{n}} of {{total}}",
+    "quote1": "You smell the coffee from the door — croissant and flat white are top notch.",
+    "quote2": "Shakshuka like on holiday — I’m back every weekend brunch.",
+    "quote3": "Unhurried service — perfect with a book.",
+    "quote4": "The best coffee around — flat white and cake hit the mark every time.",
+    "quote5": "Calm space and breakfast before work — exactly what I was looking for.",
+    "quote6": "Easy-going service — feels like coffee at a friend’s place.",
+    "quote7": "Weekend brunch is our ritual — generous plates and bold flavours.",
+    "quote8": "Cosy room and music in the background — ideal for coffee with friends.",
+    "quote9": "Especially shakshuka and house baking — I keep coming back."
+  },
+  "location": {
+    "eyebrow": "Visit",
+    "title": "Location",
+    "line1": "Kraszewskiego 9",
+    "line2": "60-501 Poznań, Poland",
+    "mapIframeTitle": "Ona i On on Google Maps",
+    "mapLink": "Open this place in Google Maps"
+  },
+  "contact": {
+    "eyebrow": "Say hello",
+    "title": "Contact",
+    "phone": "Phone",
+    "email": "Email",
+    "social": "Social",
+    "instagram": "Instagram · @onaion_jezyce",
+    "facebook": "Facebook",
+    "hours": "Hours",
+    "dayMon": "Monday",
+    "dayTue": "Tuesday",
+    "dayWed": "Wednesday",
+    "dayThu": "Thursday",
+    "dayFri": "Friday",
+    "daySat": "Saturday",
+    "daySun": "Sunday",
+    "hoursMon": "8 am–6 pm",
+    "hoursTue": "8 am–6 pm",
+    "hoursWed": "8 am–6 pm",
+    "hoursThu": "8 am–6 pm",
+    "hoursFri": "8 am–8 pm",
+    "hoursSat": "9 am–10 pm",
+    "hoursSun": "9 am–7 pm",
+    "hoursWeekday": "8 am–7 pm",
+    "hoursSunday": "9 am–7 pm",
+    "hoursHolidayNote": "Hours may differ during holidays."
+  },
+  "footer": {
+    "tagline": "For the love of people and food — all-day breakfast na Jeżycach.",
+    "contactHeading": "Contact",
+    "hoursHeading": "Hours",
+    "hoursText": "Mon–Thu 8 am–6 pm · Fri 8 am–8 pm · Sat 9 am–10 pm · Sun 9 am–7 pm",
+    "followHeading": "Follow",
+    "instagram": "Instagram · @onaion_jezyce",
+    "facebook": "Facebook · Ona i On"
+  }
+}

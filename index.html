@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ona i On | Restauracja</title>
+    <meta
+      name="description"
+      content="Ona i On — śniadania, brunch i kuchnia z serca w ciepłym wnętrzu na Jeżycach."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Oswald:wght@500;600;700&family=Pinyon+Script&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="assets/favicon-64.png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="a11y.skipLink">Przejdź do treści</a>
+
+    <header class="site-header site-header--overlay" id="top">
+      <div class="header-inner">
+        <a
+          class="logo"
+          href="#top"
+          data-i18n-attr="aria-label:a11y.logoHome"
+          aria-label="Strona główna Ona i On"
+        >
+          <span class="logo-mark" aria-hidden="true">
+            <img
+              src="assets/on-i-ona-logo.jpg"
+              alt=""
+              width="96"
+              height="96"
+              decoding="async"
+            />
+          </span>
+          <span class="logo-wordmark">
+            <span class="logo-big brand-name notranslate" translate="no">Ona i On</span>
+            <span class="logo-small">Restauracja</span>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+          <span class="sr-only" data-i18n="a11y.navMobileLabel">Menu</span>
+        </button>
+
+        <nav
+          class="site-nav"
+          id="site-nav"
+          aria-label="Menu główne"
+          data-i18n-attr="aria-label:a11y.navPrimary"
+        >
+          <div class="site-nav-panel">
+            <a href="#menu" data-i18n="nav.menu">Menu</a>
+            <a href="#gallery" data-i18n="nav.gallery">Galeria</a>
+            <a href="#about" data-i18n="nav.about">O nas</a>
+            <a href="#testimonials" data-i18n="nav.testimonials">Opinie</a>
+            <a href="#location" data-i18n="nav.location">Lokalizacja</a>
+            <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+            <a class="btn btn-filled nav-reserve" href="#contact" data-i18n="nav.reserve">Rezerwacja</a>
+                        <div
+              class="lang-switch"            <div class="lang-switch"
+              role="group"
+              data-i18n-attr="aria-label:a11y.langSwitch"
+              aria-label="Wybór języka"
+            >
+              <button type="button" class="lang-switch-btn" data-lang="pl" aria-pressed="true">PL</button>
+              <button type="button" class="lang-switch-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero hero--split" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <div class="hero-lockup">
+              <div class="hero-brand" aria-hidden="true">
+                <img
+                  class="hero-brand-icon"
+                  src="assets/on-i-ona-logo.jpg"
+                  alt=""
+                  width="480"
+                  height="480"
+                  decoding="async"
+                />
+              </div>
+              <h1 id="hero-title" class="hero-title">
+                <span class="hero-title-big brand-name notranslate" translate="no">Ona i On</span>
+              </h1>
+              <p class="hero-subtitle hero-tagline" data-i18n="hero.eyebrow">z miłości do ludzi i jedzenia</p>
+              <p class="hero-subtitle hero-lead" data-i18n="hero.lead">Śniadania serwowane przez cały dzień</p>
+            </div>
+            <div class="hero-cta-cluster">
+              <a class="btn btn-filled hero-cta" href="#menu">
+                <span data-i18n="hero.ctaMenu">Zobacz menu</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+          <figure class="hero-photo">
+            <img
+              src="assets/interior.webp"
+              alt=""
+              class="notranslate"
+              translate="no"
+              data-i18n-attr="alt:hero.heroImageAlt"
+              width="1200"
+              height="800"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Intro split (inspo) -->
+      <section class="intro-split" aria-labelledby="intro-heading">
+        <div class="intro-split-col intro-split-col--cream">
+          <h2 id="intro-heading" class="intro-split-title" data-i18n="intro.title">Od rana do wieczora</h2>
+          <p class="intro-split-lead" data-i18n="intro.lead">
+            Śniadania all day, sezonowe talerze i kawa speciality — smacznie, uczciwie i z serca.
+          </p>
+          <ul class="intro-features">
+            <li>
+              <span class="intro-feature-icon" aria-hidden="true">◇</span>
+              <span data-i18n="intro.feature1">Śniadania przez cały dzień</span>
+            </li>
+            <li>
+              <span class="intro-feature-icon" aria-hidden="true">◇</span>
+              <span data-i18n="intro.feature2">Opcje wege i sezonowe</span>
+            </li>
+            <li>
+              <span class="intro-feature-icon" aria-hidden="true">◇</span>
+              <span data-i18n="intro.feature3">Kawa, herbaty i koktajle</span>
+            </li>
+          </ul>
+          <p class="intro-script" data-i18n="intro.script">Wpadnij na śniadanie!</p>
+        </div>
+        <figure class="intro-split-col intro-split-col--photo">
+          <img
+            src="assets/breakfast-and-bevrages.jpg"
+            alt=""
+            width="900"
+            height="1200"
+            loading="lazy"
+            decoding="async"
+            data-i18n-attr="alt:intro.photoAlt"
+          />
+        </figure>
+        <div class="intro-split-col intro-split-col--dark" id="location-preview">
+          <h2 class="intro-split-title intro-split-title--light notranslate" translate="no" data-i18n="intro.locationTitle">Jeżyce</h2>
+          <p class="intro-location-text">
+            <span data-i18n="location.line1">Kraszewskiego 9</span><br />
+            <span data-i18n="location.line2">60-501 Poznań</span>
+          </p>
+          <a class="btn btn-ghost-on-dusty intro-map-link" href="#location" data-i18n="intro.mapCta">Zobacz na mapie</a>
+        </div>
+      </section>
+
+      <!-- Classics (inspo) -->
+      <section class="segment segment-classics" id="classics" aria-labelledby="classics-heading">
+        <div class="segment-inner">
+          <header class="classics-head">
+            <h2 id="classics-heading" class="section-title section-title--inverted" data-i18n="classics.title">Nasze klasyki</h2>
+            <a class="btn btn-outline-light" href="#menu">
+              <span data-i18n="classics.cta">Pełne menu</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </header>
+          <ul class="classics-grid">
+            <li class="classic-card">
+              <div class="classic-card-photo">
+                <img src="assets/tapas-plate.png" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:classics.tapasAlt" />
+              </div>
+              <h3 class="classic-card-title" data-i18n="classics.tapasTitle">Tapas & talerze</h3>
+              <p class="classic-card-desc" data-i18n="classics.tapasDesc">Do dzielenia się i do jedzenia bez pośpiechu.</p>
+            </li>
+            <li class="classic-card">
+              <div class="classic-card-photo">
+                <img src="assets/waffles-sweet.jpg" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:classics.wafflesAlt" />
+              </div>
+              <h3 class="classic-card-title" data-i18n="classics.wafflesTitle">Gofry</h3>
+              <p class="classic-card-desc" data-i18n="classics.wafflesDesc">Słodkie, chrupiące i idealne do kawy.</p>
+            </li>
+            <li class="classic-card">
+              <div class="classic-card-photo">
+                <img src="assets/burger.jpg" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:classics.burgerAlt" />
+              </div>
+              <h3 class="classic-card-title" data-i18n="classics.burgerTitle">Burgery śniadaniowe</h3>
+              <p class="classic-card-desc" data-i18n="classics.burgerDesc">Soczyste, wyraziste i na bogato.</p>
+            </li>
+            <li class="classic-card">
+              <div class="classic-card-photo">
+                <img src="assets/breakfast-all-day.jpg" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:classics.breakfastAlt" />
+              </div>
+              <h3 class="classic-card-title" data-i18n="classics.breakfastTitle">Śniadania all day</h3>
+              <p class="classic-card-desc" data-i18n="classics.breakfastDesc">Od porannego espresso po późny brunch.</p>
+            </li>
+            <li class="classic-card">
+              <div class="classic-card-photo">
+                <img src="assets/winter-teas.jpg" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:classics.teaAlt" />
+              </div>
+              <h3 class="classic-card-title" data-i18n="classics.teaTitle">Herbaty sezonowe</h3>
+              <p class="classic-card-desc" data-i18n="classics.teaDesc">Ciepłe napary na chłodniejsze dni.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section class="segment segment-menu" id="menu" aria-labelledby="menu-heading">
+        <div class="segment-inner menu-layout">
+          <header class="menu-intro">
+            <div class="menu-intro-text">
+              <p class="eyebrow dusty-text" data-i18n="menu.eyebrow">Śniadanie · lunch · napoje</p>
+              <h2 id="menu-heading" class="section-title" data-i18n="menu.title">Menu</h2>
+              <span class="rule"></span>
+              <p class="lead menu-intro-lead" data-i18n="menu.lead">
+                Śniadanie i lunch serwowane cały dzień.
+              </p>
+            </div>
+          </header>
+
+          <div class="menu-catalog">
+            <div class="menu-catalog-columns">
+              <div class="menu-catalog-col menu-catalog-col--food">
+            <div class="menu-category">
+              <h3 class="menu-category-heading" data-i18n="menu.catAllDay">ŚNIADANIE I LUNCH CAŁY DZIEŃ</h3>
+              <h4 class="menu-subcategory-heading" data-i18n="menu.catBreakfast">ŚNIADANIE</h4>
+
+              <ul class="menu-items">
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name notranslate" translate="no" data-i18n="menu.breakfast.jezyckie.name">JEŻYCKIE ŚNIADANIE</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.jezyckie.price">39 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.jezyckie.desc">jajecznica (na maśle / z boczkiem / z pomidorami), twaróg, żółty ser, sałatka, pieczywo, masło</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.breakfast.english.name">ŚNIADANIE ANGIELSKIE</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.english.price">44 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.english.desc">jajka sadzone, parówki, boczek, fasolka po bretońsku, boczniaki, grillowany pomidor, pieczywo, masło</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name notranslate" translate="no" data-i18n="menu.breakfast.toast.name">TOST JEŻYCKI</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.toast.price">42 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.toast.desc">chleb, kapusta kiszona, sos jeżycki, cheddar, boczek lub szynka</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.breakfast.schiacciata_mushroom.name">SCHIACCIATA Z BOCZNIAKAMI</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.schiacciata_mushroom.price">47 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.schiacciata_mushroom.desc">ciabatta, szarpane boczniaki, chutney z czerwonej cebuli, sałata, ogórki, musztardowe mayo</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.breakfast.schiacciata_pork.name">SCHIACCIATA Z PULLED PORK</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.schiacciata_pork.price">44 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.schiacciata_pork.desc">ciabatta, pulled pork, boczek, chutney cebulowy, sałata, ogórki, musztardowe mayo</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.breakfast.shakshuka.name">SZAKSZUKA Z FETĄ</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.shakshuka.price">39 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.shakshuka.desc">jajka, sos pomidorowo-paprykowy z czosnkiem i kminkiem, feta, sałata, pieczywo, masło</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.breakfast.pulled_omelette.name">OMLET Z PULLED PORK</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.pulled_omelette.price">44 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.pulled_omelette.desc">omlet z 3 jajek, pulled pork, sałata, ogórki, pieczywo, masło</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.breakfast.sweet_omelette.name">SŁODKI OMLET Z OWOCAMI</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.sweet_omelette.price">37 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.sweet_omelette.desc">omlet z 3 jajek, jogurt, świeże owoce, puree owocowe</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.breakfast.oatmeal.name">OWSIANKA</span>
+                    <span class="menu-item-price" data-i18n="menu.breakfast.oatmeal.price">28 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.oatmeal.desc">owsianka, świeże owoce, jogurt naturalny, dodatek (puree owocowe / miód)
+Masło orzechowe (łyżka) – 5 zł · Białko (30 g) – 9 zł</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.breakfast.sides.name">Dodatki</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.breakfast.sides.desc">chleb (bezglutenowy) – 6 zł · potrójny boczek – 6 zł · parówka – 6 zł · twaróg – 7 zł · awokado – 9 zł · jajko – 3 zł · musztarda/ketchup – 3 zł</p>
+                </li>
+              </ul>
+              <h4 class="menu-subcategory-heading" data-i18n="menu.catLunch">LUNCH</h4>
+
+              <ul class="menu-items">
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.spring_soup.name">WIOSENNA ZUPA WARZYWNA</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.spring_soup.price">24 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.spring_soup.desc">młode warzywa, lekki wywar warzywny</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.pork_cutlet.name">KOTLET SCHABOWY</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.pork_cutlet.price">44 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.pork_cutlet.desc">klasyczny kotlet schabowy, ziemniaki, buraczki</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.veg_cutlet.name">KOTLET WEGETARIAŃSKI</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.veg_cutlet.price">42 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.veg_cutlet.desc">panierowane boczniaki, ziemniaki, buraczki</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.pulled_pork.name">PULLED PORK</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.pulled_pork.price">47 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.pulled_pork.desc">pulled pork, pieczone ziemniaki, ogórki, sałatka</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.cauliflower.name">KALAFIOR / KURCZAK PANIEROWANY Z KASZĄ I WARZYWAMI</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.cauliflower.price">36 zł / 38 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.cauliflower.desc">bulgur z warzywami, panierowany kalafior lub kurczak, marynowana czerwona cebula, sambal mayo, pietruszka</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.pasta_chicken.name">MAKARON Z CUKINIĄ I KURCZAKIEM</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.pasta_chicken.price">44 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.pasta_chicken.desc">sos z cukinii i brokułów, kurczak, czosnek, szpinak</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.pasta_tomato.name">MAKARON Z CUKINIĄ I SUSZONYMI POMIDORAMI</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.pasta_tomato.price">38 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.pasta_tomato.desc">sos z cukinii i brokułów, suszone pomidory, czosnek, szpinak</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.burger.name">BURGER Z BOCZNIKAMI / KURCZAKIEM (PANKO)</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.burger.price">49 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.burger.desc">curry mayo, sałata lodowa, szalotka, chilli</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.mini_burgers.name">MINI BURGERY Z ZIEMNIAKAMI I SOSEM KOREAŃSKIM</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.mini_burgers.price">49 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.mini_burgers.desc">boczniak / stripsy z kurczaka / pulled pork — wieprzowina, musztardowe mayo, sałata, ogórki</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.sides.name">Dodatki</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.sides.desc">ziemniaki pieczone – 12 zł · pulled pork – 18 zł · sosy (60 ml) – 5 zł</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.cheese_board.name">DESKA SERÓW I WĘDLIN</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.cheese_board.price">65 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.cheese_board.desc">wybór serów i wędlin, oliwa, oliwki, pieczywo</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.lunch.nachos.name">NACHOS</span>
+                    <span class="menu-item-price" data-i18n="menu.lunch.nachos.price">15 zł / 30 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.lunch.nachos.desc">standard / duża porcja</p>
+                </li>
+              </ul>
+            </div>
+              </div>
+              <div class="menu-catalog-col menu-catalog-col--drinks">
+            <div class="menu-category">
+              <h3 class="menu-category-heading" data-i18n="menu.catDrinks">NAPOJE CIEPŁE I ZIMNE</h3>
+              <h4 class="menu-subcategory-heading" data-i18n="menu.catCoffee">KAWA</h4>
+
+              <ul class="menu-items">
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.espresso.name">Espresso</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.espresso.price">10 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.doppio.name">Espresso doppio</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.doppio.price">12 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.macchiato.name">Espresso macchiato</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.macchiato.price">12 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.tonic.name">Tonic espresso (250 ml)</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.tonic.price">18 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.orange.name">Orange espresso (250 ml)</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.orange.price">19 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.barraquito.name">Barraquito (250 ml)</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.barraquito.price">26 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.americano.name">Double americano (250 ml)</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.americano.price">14 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.flatwhite.name">Flat white</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.coffee.flatwhite.desc">małe 250 ml – 17 zł · duże 400 ml – 21 zł</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.cappuccino.name">Cappuccino</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.coffee.cappuccino.desc">małe 250 ml – 14 zł · duże 400 ml – 17 zł</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.latte.name">Latte (300 ml)</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.latte.price">15 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.coffee.iced.name">Kawa mrożona (400 ml)</span>
+                    <span class="menu-item-price" data-i18n="menu.coffee.iced.price">19 zł</span>
+                  </div>
+                </li>
+              </ul>
+
+              <h4 class="menu-subcategory-heading" data-i18n="menu.catTea">HERBATA</h4>
+
+              <ul class="menu-items">
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.tea.selection.name">Herbata</span>
+                    <span class="menu-item-price" data-i18n="menu.tea.selection.price">14 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.tea.selection.desc">czarna, zielona, biała, jaśminowa, mango-granat, owoce jagodowe, szarlotka, rooibos pomarańczowy, truskawkowa, mięta, mięta-mango</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.tea.iced.name">Herbata mrożona</span>
+                    <span class="menu-item-price" data-i18n="menu.tea.iced.price">20 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.tea.iced.desc">jaśminowa, mango-granat, owoce jagodowe, szarlotka, rooibos pomarańczowy, truskawkowa, mięta, mięta-mango</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.tea.turmeric.name">Herbata z kurkumą</span>
+                    <span class="menu-item-price" data-i18n="menu.tea.turmeric.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.tea.turmeric.desc">herbata, kurkuma, cytryna, imbir, miód</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.tea.raspberry.name">Herbata z malinami</span>
+                    <span class="menu-item-price" data-i18n="menu.tea.raspberry.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.tea.raspberry.desc">herbata, cytryna, miód, cynamon, puree malinowe</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.infusion.her.name">Napar „Jej”</span>
+                    <span class="menu-item-price" data-i18n="menu.infusion.her.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.infusion.her.desc">kurkuma, cynamon, goździki, suszone owoce, syrop z kwiatów bzu, limonka</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.infusion.his.name">Napar „Jego”</span>
+                    <span class="menu-item-price" data-i18n="menu.infusion.his.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.infusion.his.desc">imbir, miód, rozmaryn, sok z cytryny, pomarańcza, cytryna</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.infusion.raspberry.name">Napar malinowy</span>
+                    <span class="menu-item-price" data-i18n="menu.infusion.raspberry.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.infusion.raspberry.desc">puree malinowe, kardamon, rozmaryn, pomarańcza, miód</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.infusion.tamarind.name">Napar z tamaryndowca i chili</span>
+                    <span class="menu-item-price" data-i18n="menu.infusion.tamarind.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.infusion.tamarind.desc">wyciąg z tamaryndowca, imbir, limonka, chili, pomarańcza, miód</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.drinks.hot_chocolate.name">Gorąca czekolada z bitą śmietaną</span>
+                    <span class="menu-item-price" data-i18n="menu.drinks.hot_chocolate.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.drinks.hot_chocolate.desc">czekolada, pianki marshmallow</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.drinks.milk_swap.name">Zamień mleko</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.drinks.milk_swap.desc">bez laktozy lub roślinne: soja, migdał, kokos, owies – 3 zł · spienione mleko – 1 zł</p>
+                </li>
+              </ul>
+
+              <h4 class="menu-subcategory-heading" data-i18n="menu.catCold">NA ZIMNO</h4>
+
+              <ul class="menu-items">
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.perlage_300.name">Woda perlage 300 ml</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.perlage_300.price">10 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.perlage_700.name">Woda perlage 700 ml</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.perlage_700.price">17 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.water_300.name">Woda (niegazowana / gazowana) 300 ml</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.water_300.price">8 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.water_700.name">Woda (niegazowana / gazowana) 700 ml</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.water_700.price">13 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.coconut.name">Woda kokosowa 330 ml</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.coconut.price">16 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.lemonade.name">Lemoniada 400 ml</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.lemonade.price">20 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.cold.lemonade.desc">ogórkowo-bazyliowa, zielona herbata, marakuja, kwiat bzu, cytrynowa, lychee, rabarbar, malina, mango, yuzu</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.juice_fresh.name">Sok świeżo wyciskany 250 ml</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.juice_fresh.price">20 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.juice.name">Sok owocowy 330 ml</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.juice.price">12 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.cold.juice.desc">jabłko, pomarańcza</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.on_lemon.name">On Lemon</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.on_lemon.price">15 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.cold.to_nic.name">To Nic</span>
+                    <span class="menu-item-price" data-i18n="menu.cold.to_nic.price">15 zł</span>
+                  </div>
+                </li>
+              </ul>
+
+              <h4 class="menu-subcategory-heading" data-i18n="menu.catMatcha">MATCHA</h4>
+
+              <ul class="menu-items">
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.matcha.hot.name">Matcha tradycyjna na ciepło</span>
+                    <span class="menu-item-price" data-i18n="menu.matcha.hot.price">17 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.matcha.tonic.name">Matcha tonic</span>
+                    <span class="menu-item-price" data-i18n="menu.matcha.tonic.price">18 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.matcha.iced.name">Matcha mrożona</span>
+                    <span class="menu-item-price" data-i18n="menu.matcha.iced.price">26 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.matcha.iced.desc">mango, yuzu, ananas, żabikobaka, jagody, malina, marakuja</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.matcha.lemonade_bb.name">Lemoniada matcha borówka–kokos</span>
+                    <span class="menu-item-price" data-i18n="menu.matcha.lemonade_bb.price">24 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.matcha.lemonade_bb.desc">matcha, woda kokosowa, puree borówkowe</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.matcha.lemonade_honey.name">Miód–limonka</span>
+                    <span class="menu-item-price" data-i18n="menu.matcha.lemonade_honey.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.matcha.lemonade_honey.desc">matcha, woda, sok z limonki, miód</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.matcha.lemonade_orange.name">Pomarańcza</span>
+                    <span class="menu-item-price" data-i18n="menu.matcha.lemonade_orange.price">19 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.matcha.lemonade_orange.desc">matcha, świeży sok pomarańczowy</p>
+                </li>
+              </ul>
+
+              <h4 class="menu-subcategory-heading" data-i18n="menu.catBeer">PIWO I KRAFTY</h4>
+
+              <ul class="menu-items">
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.beer.za_miastem.name">Browar Za Miastem 0,5 l</span>
+                    <span class="menu-item-price" data-i18n="menu.beer.za_miastem.price">20 zł</span>
+                  </div>
+                  <p class="menu-item-desc" data-i18n="menu.beer.za_miastem.desc">zajrzyj do lodówki i wybierz swój smak</p>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.beer.czech.name">Piwo czeskie 0,5 l</span>
+                    <span class="menu-item-price" data-i18n="menu.beer.czech.price">20 zł</span>
+                  </div>
+                </li>
+                <li class="menu-item">
+                  <div class="menu-item-head">
+                    <span class="menu-item-name" data-i18n="menu.beer.cieszyn.name">Cieszyn Lager 0,33 l</span>
+                    <span class="menu-item-price" data-i18n="menu.beer.cieszyn.price">16 zł</span>
+                  </div>
+                </li>
+              </ul>
+
+            </div>
+              </div>
+            </div>
+
+            <p class="menu-note" data-i18n="menu.serviceNote">
+              Śniadanie i lunch serwujemy przez cały dzień — zapytaj o aktualną kartę u obsługi.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="segment segment-gallery segment-gallery--vibe" id="gallery" aria-label="Galeria" data-i18n-attr="aria-label:a11y.galleryRegion">
+        <div class="vibe-gallery">
+          <figure class="vibe-gallery-item">
+            <img src="assets/gallery/breakfast-hearty.jpg" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:gallery.vibeBreakfast" />
+          </figure>
+          <figure class="vibe-gallery-item">
+            <img src="assets/gallery/burger-hearty.jpg" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:gallery.vibeBurger" />
+          </figure>
+          <figure class="vibe-gallery-item">
+            <img src="assets/gallery/drinks-hearty.jpg" alt="" loading="lazy" decoding="async" data-i18n-attr="alt:gallery.vibeDrinks" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="segment segment-about dusty-panel" id="about" aria-labelledby="about-heading">
+        <div class="segment-inner about-stack">
+          <div class="segment-head center-head about-head-dusty">
+            <p class="eyebrow inverted-eyebrow" data-i18n="about.eyebrow">Nasze miejsce</p>
+            <h2 id="about-heading" class="section-title inverted-title" data-i18n="about.title">O nas</h2>
+            <span class="rule rule-light center-rule"></span>
+            <p class="about-love-line" data-i18n="about.tagline">Z sercem</p>
+          </div>
+
+          <div
+            class="about-gallery"
+            data-about-gallery
+            role="region"
+            aria-label="Galeria Ona i On"
+            data-i18n-attr="aria-label:a11y.galleryRegion"
+          >
+            <div
+              class="about-photo-grid"
+              tabindex="0"
+              role="group"
+              aria-label="Zdjęcia"
+              data-i18n-attr="aria-label:a11y.galleryPhotos"
+            >
+              <figure class="about-photo-card">
+                <img
+                  src="assets/about-us/owner.jpg"
+                  alt="Właściciele Ona i On"
+                  data-i18n-attr="alt:about.altOwners"
+                  width="1080"
+                  height="1351"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure class="about-photo-card">
+                <img
+                  src="assets/about-us/couple-eating.png"
+                  alt="Goście przy stole w Ona i On"
+                  data-i18n-attr="alt:about.altGuests"
+                  width="1024"
+                  height="1280"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure class="about-photo-card">
+                <img
+                  src="assets/about-us/outside-image.png"
+                  alt="Ona i On — wejście na Jeżycach"
+                  data-i18n-attr="alt:about.altOutside"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+            <div class="about-photo-dots" aria-label="Wskaźniki zdjęć" data-i18n-attr="aria-label:a11y.galleryDots"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="segment" id="testimonials" aria-labelledby="testimonials-heading">
+        <div class="segment-inner">
+          <div class="segment-head center-head">
+            <h2 id="testimonials-heading" class="section-title" data-i18n="testimonials.title">Opinie</h2>
+            <span class="rule center-rule"></span>
+            <p class="testimonials-summary">
+              <span class="testimonials-summary-row">
+                <strong class="testimonials-score"
+                  ><span data-i18n="testimonials.averageScore">4.8</span
+                  ><span class="sr-only" data-i18n="testimonials.scoreSuffix"> na 5 gwiazdek</span></strong
+                >
+                <span class="aggregate-stars" aria-hidden="true">
+                  <svg class="aggregate-star-svg" viewBox="0 0 24 24" focusable="false">
+                    <path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                  </svg>
+                  <svg class="aggregate-star-svg" viewBox="0 0 24 24" focusable="false">
+                    <path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                  </svg>
+                  <svg class="aggregate-star-svg" viewBox="0 0 24 24" focusable="false">
+                    <path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                  </svg>
+                  <svg class="aggregate-star-svg" viewBox="0 0 24 24" focusable="false">
+                    <path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                  </svg>
+                  <span class="aggregate-star-partial" style="--aggregate-star-fill: 0.8">
+                    <svg class="aggregate-star-svg aggregate-star-svg--track" viewBox="0 0 24 24" focusable="false">
+                      <path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                    </svg>
+                    <span class="aggregate-star-partial-fill">
+                      <svg class="aggregate-star-svg" viewBox="0 0 24 24" focusable="false">
+                        <path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                      </svg>
+                    </span>
+                  </span>
+                </span>
+                <span class="testimonials-summary-dot" aria-hidden="true">·</span>
+                <span class="testimonials-review-count"
+                  ><span class="sr-only" data-i18n="testimonials.basedOn">Na podstawie </span
+                  ><span data-i18n="testimonials.reviewCount">1 524 opinie</span></span
+                >
+              </span>
+            </p>
+          </div>
+          <div class="testimonials-quotes" role="region" aria-labelledby="testimonials-heading">
+            <div class="quotes">
+              <blockquote class="quote-card quote-card--review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/tomek-kreczmar.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote1">Tu pachnie kawą od progu — croissant i flat white na poziomie.</p>
+                <footer>Tomek K.</footer>
+              </blockquote>
+              <blockquote class="quote-card quote-card--review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/marta-cacic.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote2">Szakszuka jak z moich wakacji — wracam na weekendowy brunch.</p>
+                <footer>Marta Ć.</footer>
+              </blockquote>
+              <blockquote class="quote-card quote-card--review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/palina-kratovich.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote3">Obsługa bez pośpiechu, idealnie na spotkanie z książką.</p>
+                <footer>Palina K.</footer>
+              </blockquote>
+              <blockquote class="quote-card quote-card--review quote-card--long-review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/aleksandra-markiewicz.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote4">Najlepsza kawa w okolicy — flat white i ciasto za każdym razem na poziomie.</p>
+                <footer>Aleksandra M.</footer>
+              </blockquote>
+              <blockquote class="quote-card quote-card--review quote-card--long-review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/artur-zieba.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote5">Spokój, przestrzeń i śniadanie przed pracą — dokładnie tego szukałem.</p>
+                <footer>Artur Z.</footer>
+              </blockquote>
+              <blockquote class="quote-card quote-card--review quote-card--long-review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/cindy-chou.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote6">Obsługa bez pośpiechu — jak kawowa chwila u znajomych.</p>
+                <footer>Cindy C.</footer>
+              </blockquote>
+              <blockquote class="quote-card quote-card--review quote-card--long-review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/julia-andrzejewska.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote7">Weekendowy brunch to nasza tradycja — porcje szczodre i wyraziste smaki.</p>
+                <footer>Julia A.</footer>
+              </blockquote>
+              <blockquote class="quote-card quote-card--review quote-card--long-review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/kirill-kaluga.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote8">Klimatyczny lokal i muzyka w tle — idealnie na kawę z przyjaciółmi.</p>
+                <footer>Kirill K.</footer>
+              </blockquote>
+              <blockquote class="quote-card quote-card--review quote-card--long-review">
+                <div class="quote-card-meta">
+                  <img class="quote-card-avatar" src="assets/testimonial-icons/mieczylaw-wila.png" alt="" width="104" height="104" loading="lazy" decoding="async" />
+                  <div class="quote-stars-wrap">
+                    <div class="quote-stars" role="img" aria-label="Ocena 5 na 5 gwiazdek" data-i18n-attr="aria-label:testimonials.fiveStarsAria">
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="quote-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <p data-i18n="testimonials.quote9">Szczególnie polecam szakszukę i domowe wypieki — wracam po więcej.</p>
+                <footer>Mieczyław W.</footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location + Contact -->
+      <section class="segment segment-bottom" aria-label="Odwiedź nas" data-i18n-attr="aria-label:a11y.visitSection">
+        <div class="segment-inner two-col">
+          <div class="segment-block segment-panel" id="location">
+            <p class="eyebrow dusty-text" data-i18n="location.eyebrow">Odwiedź nas</p>
+            <h2 class="section-title" data-i18n="location.title">Lokalizacja</h2>
+            <span class="rule"></span>
+            <p class="address">
+              <span data-i18n="location.line1">Kraszewskiego 9</span><br />
+              <span data-i18n="location.line2">60-501 Poznań, Polska</span>
+            </p>
+            <div class="location-map-wrap">
+              <iframe
+                title="Ona i On w Mapach Google"
+                data-i18n-attr="title:location.mapIframeTitle"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Kraszewskiego+9%2C+60-501+Pozna%C5%84%2C+Polska&amp;hl=pl&amp;z=17&amp;output=embed"
+                allowfullscreen=""
+              ></iframe>
+            </div>
+            <p class="location-map-link">
+              <a
+                href="https://www.google.com/maps/search/?api=1&amp;query=Ona+i+On+Kraszewskiego+9+60-501+Pozna%C5%84"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="location.mapLink"
+              >
+                Otwórz miejsce w Mapach Google
+              </a>
+            </p>
+          </div>
+
+          <div class="segment-block segment-panel bordered" id="contact">
+            <p class="eyebrow dusty-text" data-i18n="contact.eyebrow">Napisz do nas</p>
+            <h2 class="section-title" data-i18n="contact.title">Kontakt</h2>
+            <span class="rule"></span>
+            <dl class="contact-lines">
+              <div>
+                <dt data-i18n="contact.phone">Telefon</dt>
+                <dd><a href="tel:+48882179388">+48 882 179 388</a></dd>
+              </div>
+              <div>
+                <dt data-i18n="contact.email">E-mail</dt>
+                <dd>
+                  <a href="mailto:onaion.restauracja@gmail.com">onaion.restauracja@gmail.com</a>
+                </dd>
+              </div>
+
+              <div>
+                <dt data-i18n="contact.social">Social media</dt>
+                <dd class="contact-social-links">
+                  <a href="https://www.instagram.com/onaion_jezyce" target="_blank" rel="noopener noreferrer" data-i18n="contact.instagram">Instagram · @onaion_jezyce</a>
+                  <a href="https://www.facebook.com/onaion.jezyce/" target="_blank" rel="noopener noreferrer" data-i18n="contact.facebook">Facebook</a>
+                </dd>
+              </div>
+              <div>
+                <dt data-i18n="contact.hours">Godziny</dt>
+                <dd>
+                  <dl class="contact-hours">
+                    <div class="contact-hours-row">
+                      <dt data-i18n="contact.dayMon">Poniedziałek</dt>
+                      <dd data-i18n="contact.hoursMon">8:00–18:00</dd>
+                    </div>
+                    <div class="contact-hours-row">
+                      <dt data-i18n="contact.dayTue">Wtorek</dt>
+                      <dd data-i18n="contact.hoursTue">8:00–18:00</dd>
+                    </div>
+                    <div class="contact-hours-row">
+                      <dt data-i18n="contact.dayWed">Środa</dt>
+                      <dd data-i18n="contact.hoursWed">8:00–18:00</dd>
+                    </div>
+                    <div class="contact-hours-row">
+                      <dt data-i18n="contact.dayThu">Czwartek</dt>
+                      <dd data-i18n="contact.hoursThu">8:00–18:00</dd>
+                    </div>
+                    <div class="contact-hours-row">
+                      <dt data-i18n="contact.dayFri">Piątek</dt>
+                      <dd data-i18n="contact.hoursFri">8:00–20:00</dd>
+                    </div>
+                    <div class="contact-hours-row">
+                      <dt data-i18n="contact.daySat">Sobota</dt>
+                      <dd data-i18n="contact.hoursSat">9:00–22:00</dd>
+                    </div>
+                    <div class="contact-hours-row">
+                      <dt data-i18n="contact.daySun">Niedziela</dt>
+                      <dd data-i18n="contact.hoursSun">9:00–19:00</dd>
+                    </div>
+                  </dl>
+                  <p class="contact-hours-note" data-i18n="contact.hoursHolidayNote">
+                    Hours may differ during holidays.
+                  </p>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h3 class="footer-heading footer-heading--brand brand-name notranslate" translate="no">
+            Ona i On
+          </h3>
+          <p data-i18n="footer.tagline">Z miłości do ludzi i jedzenia — śniadania przez cały dzień na Jeżycach.</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading" data-i18n="footer.contactHeading">Kontakt</h3>
+          <p class="footer-contact">
+            <a href="tel:+48882179388">+48 882 179 388</a><br />
+            <a href="mailto:onaion.restauracja@gmail.com">onaion.restauracja@gmail.com</a>
+          </p>
+          <p class="footer-address">
+            <span data-i18n="location.line1">Kraszewskiego 9</span><br />
+            <span data-i18n="location.line2">60-501 Poznań, Polska</span>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading" data-i18n="footer.hoursHeading">Godziny</h3>
+          <p data-i18n="footer.hoursText">Pn–Czw 8:00–18:00 · Pt 8:00–20:00 · Sob 9:00–22:00 · Nd 9:00–19:00</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading" data-i18n="footer.followHeading">Obserwuj</h3>
+          <ul class="social">
+            <li>
+              <a href="https://www.instagram.com/onaion_jezyce" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="footer.instagram">Instagram · @onaion_jezyce</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/onaion.jezyce/" target="_blank" rel="noopener noreferrer">
+                <span class="notranslate" translate="no" data-i18n="footer.facebook">Facebook · Ona i On</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-meta">
+        © <span id="year"></span>
+        <span class="brand-name notranslate" translate="no">Ona i On</span> · Poznań
+      </p>
+    </footer>
+
+    <script defer src="i18n.js"></script>
+    <script defer src="script.js"></script>
+  </body>
+</html>

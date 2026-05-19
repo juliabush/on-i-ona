@@ -1,0 +1,507 @@
+{
+  "meta": {
+    "title": "Ona i On | Restauracja",
+    "description": "Ona i On — z miłości do ludzi i jedzenia. Śniadania przez cały dzień na Jeżycach, Kraszewskiego 9, Poznań."
+  },
+  "a11y": {
+    "skipLink": "Przejdź do treści",
+    "logoHome": "Strona główna Ona i On",
+    "navPrimary": "Menu główne",
+    "navMobileLabel": "Menu",
+    "highlights": "Wyróżnienia",
+    "visitSection": "Odwiedź nas",
+    "galleryRegion": "Galeria Ona i On",
+    "galleryPhotos": "Zdjęcia",
+    "foodGalleryScroller": "Przewijana galeria potraw",
+    "galleryDots": "Wskaźniki zdjęć",
+    "langSwitch": "Wybór języka"
+  },
+  "nav": {
+    "menu": "Menu",
+    "gallery": "Galeria",
+    "about": "O nas",
+    "testimonials": "Opinie",
+    "location": "Lokalizacja",
+    "contact": "Kontakt",
+    "reserve": "Rezerwacja"
+  },
+  "lang": {
+    "pl": "PL",
+    "en": "EN"
+  },
+  "hero": {
+    "eyebrow": "z miłości do ludzi i jedzenia",
+    "subtitle": "Restauracja",
+    "lead": "Śniadania serwowane przez cały dzień",
+    "ctaMenu": "Zobacz menu",
+    "ctaReserve": "Rezerwacja online",
+    "heroImageAlt": "Wnętrze restauracji Ona i On na Jeżycach"
+  },
+  "intro": {
+    "title": "Od rana do wieczora",
+    "lead": "Śniadania all day, sezonowe talerze i kawa speciality — smacznie, uczciwie i z serca.",
+    "feature1": "Śniadania przez cały dzień",
+    "feature2": "Opcje wege i sezonowe",
+    "feature3": "Kawa, herbaty i koktajle",
+    "script": "Wpadnij na śniadanie!",
+    "photoAlt": "Śniadanie i napoje w Ona i On",
+    "locationTitle": "Jeżyce",
+    "mapCta": "Zobacz na mapie"
+  },
+  "classics": {
+    "title": "Nasze klasyki",
+    "cta": "Pełne menu",
+    "tapasTitle": "Tapas & talerze",
+    "tapasDesc": "Do dzielenia się i do jedzenia bez pośpiechu.",
+    "tapasAlt": "Talerz tapas w Ona i On",
+    "wafflesTitle": "Gofry",
+    "wafflesDesc": "Słodkie, chrupiące i idealne do kawy.",
+    "wafflesAlt": "Gofry z dodatkami",
+    "burgerTitle": "Burgery śniadaniowe",
+    "burgerDesc": "Soczyste, wyraziste i na bogato.",
+    "burgerAlt": "Burger śniadaniowy",
+    "breakfastTitle": "Śniadania all day",
+    "breakfastDesc": "Od porannego espresso po późny brunch.",
+    "breakfastAlt": "Śniadanie i napoje",
+    "teaTitle": "Herbaty sezonowe",
+    "teaDesc": "Ciepłe napary na chłodniejsze dni.",
+    "teaAlt": "Herbaty sezonowe"
+  },
+  "highlight": {
+    "breakfastTitle": "Śniadanie",
+    "breakfastBody": "Tosty, jajka i talerze na spokojny start — serwujemy codziennie do 14:00.",
+    "brunchTitle": "Brunch",
+    "brunchBody": "Ciepłe dania i sezonowe smaki — idealnie, gdy chcesz zostać na dłużej.",
+    "coffeeTitle": "Kawa",
+    "coffeeBody": "Espresso, przelew i klasyki na mleku — palona i parzona z troską o balans."
+  },
+  "menu": {
+    "eyebrow": "Śniadanie · lunch · napoje",
+    "title": "Menu",
+    "lead": "Śniadanie i lunch serwowane cały dzień.",
+    "catAllDay": "ŚNIADANIE I LUNCH CAŁY DZIEŃ",
+    "catBreakfast": "ŚNIADANIE",
+    "catLunch": "LUNCH",
+    "catDrinks": "NAPOJE CIEPŁE I ZIMNE",
+    "catCoffee": "KAWA",
+    "catTea": "HERBATA",
+    "catCold": "NA ZIMNO",
+    "catMatcha": "MATCHA",
+    "catBeer": "PIWO I KRAFTY",
+    "serviceNote": "Śniadanie i lunch serwujemy przez cały dzień — zapytaj o aktualną kartę u obsługi.",
+    "breakfast": {
+      "jezyckie": {
+        "name": "JEŻYCKIE ŚNIADANIE",
+        "price": "39 zł",
+        "desc": "jajecznica (na maśle / z boczkiem / z pomidorami), twaróg, żółty ser, sałatka, pieczywo, masło"
+      },
+      "english": {
+        "name": "ŚNIADANIE ANGIELSKIE",
+        "price": "44 zł",
+        "desc": "jajka sadzone, parówki, boczek, fasolka po bretońsku, boczniaki, grillowany pomidor, pieczywo, masło"
+      },
+      "toast": {
+        "name": "TOST JEŻYCKI",
+        "price": "42 zł",
+        "desc": "chleb, kapusta kiszona, sos jeżycki, cheddar, boczek lub szynka"
+      },
+      "schiacciata_mushroom": {
+        "name": "SCHIACCIATA Z BOCZNIAKAMI",
+        "price": "47 zł",
+        "desc": "ciabatta, szarpane boczniaki, chutney z czerwonej cebuli, sałata, ogórki, musztardowe mayo"
+      },
+      "schiacciata_pork": {
+        "name": "SCHIACCIATA Z PULLED PORK",
+        "price": "44 zł",
+        "desc": "ciabatta, pulled pork, boczek, chutney cebulowy, sałata, ogórki, musztardowe mayo"
+      },
+      "shakshuka": {
+        "name": "SZAKSZUKA Z FETĄ",
+        "price": "39 zł",
+        "desc": "jajka, sos pomidorowo-paprykowy z czosnkiem i kminkiem, feta, sałata, pieczywo, masło"
+      },
+      "pulled_omelette": {
+        "name": "OMLET Z PULLED PORK",
+        "price": "44 zł",
+        "desc": "omlet z 3 jajek, pulled pork, sałata, ogórki, pieczywo, masło"
+      },
+      "sweet_omelette": {
+        "name": "SŁODKI OMLET Z OWOCAMI",
+        "price": "37 zł",
+        "desc": "omlet z 3 jajek, jogurt, świeże owoce, puree owocowe"
+      },
+      "oatmeal": {
+        "name": "OWSIANKA",
+        "price": "28 zł",
+        "desc": "owsianka, świeże owoce, jogurt naturalny, dodatek (puree owocowe / miód)\nMasło orzechowe (łyżka) – 5 zł · Białko (30 g) – 9 zł"
+      },
+      "sides": {
+        "name": "Dodatki",
+        "price": "",
+        "desc": "chleb (bezglutenowy) – 6 zł · potrójny boczek – 6 zł · parówka – 6 zł · twaróg – 7 zł · awokado – 9 zł · jajko – 3 zł · musztarda/ketchup – 3 zł"
+      }
+    },
+    "lunch": {
+      "spring_soup": {
+        "name": "WIOSENNA ZUPA WARZYWNA",
+        "price": "24 zł",
+        "desc": "młode warzywa, lekki wywar warzywny"
+      },
+      "pork_cutlet": {
+        "name": "KOTLET SCHABOWY",
+        "price": "44 zł",
+        "desc": "klasyczny kotlet schabowy, ziemniaki, buraczki"
+      },
+      "veg_cutlet": {
+        "name": "KOTLET WEGETARIAŃSKI",
+        "price": "42 zł",
+        "desc": "panierowane boczniaki, ziemniaki, buraczki"
+      },
+      "pulled_pork": {
+        "name": "PULLED PORK",
+        "price": "47 zł",
+        "desc": "pulled pork, pieczone ziemniaki, ogórki, sałatka"
+      },
+      "cauliflower": {
+        "name": "KALAFIOR / KURCZAK PANIEROWANY Z KASZĄ I WARZYWAMI",
+        "price": "36 zł / 38 zł",
+        "desc": "bulgur z warzywami, panierowany kalafior lub kurczak, marynowana czerwona cebula, sambal mayo, pietruszka"
+      },
+      "pasta_chicken": {
+        "name": "MAKARON Z CUKINIĄ I KURCZAKIEM",
+        "price": "44 zł",
+        "desc": "sos z cukinii i brokułów, kurczak, czosnek, szpinak"
+      },
+      "pasta_tomato": {
+        "name": "MAKARON Z CUKINIĄ I SUSZONYMI POMIDORAMI",
+        "price": "38 zł",
+        "desc": "sos z cukinii i brokułów, suszone pomidory, czosnek, szpinak"
+      },
+      "burger": {
+        "name": "BURGER Z BOCZNIKAMI / KURCZAKIEM (PANKO)",
+        "price": "49 zł",
+        "desc": "curry mayo, sałata lodowa, szalotka, chilli"
+      },
+      "mini_burgers": {
+        "name": "MINI BURGERY Z ZIEMNIAKAMI I SOSEM KOREAŃSKIM",
+        "price": "49 zł",
+        "desc": "boczniak / stripsy z kurczaka / pulled pork — wieprzowina, musztardowe mayo, sałata, ogórki"
+      },
+      "sides": {
+        "name": "Dodatki",
+        "price": "",
+        "desc": "ziemniaki pieczone – 12 zł · pulled pork – 18 zł · sosy (60 ml) – 5 zł"
+      },
+      "cheese_board": {
+        "name": "DESKA SERÓW I WĘDLIN",
+        "price": "65 zł",
+        "desc": "wybór serów i wędlin, oliwa, oliwki, pieczywo"
+      },
+      "nachos": {
+        "name": "NACHOS",
+        "price": "15 zł / 30 zł",
+        "desc": "standard / duża porcja"
+      }
+    },
+    "coffee": {
+      "espresso": {
+        "name": "Espresso",
+        "price": "10 zł"
+      },
+      "doppio": {
+        "name": "Espresso doppio",
+        "price": "12 zł"
+      },
+      "macchiato": {
+        "name": "Espresso macchiato",
+        "price": "12 zł"
+      },
+      "tonic": {
+        "name": "Tonic espresso (250 ml)",
+        "price": "18 zł"
+      },
+      "orange": {
+        "name": "Orange espresso (250 ml)",
+        "price": "19 zł"
+      },
+      "barraquito": {
+        "name": "Barraquito (250 ml)",
+        "price": "26 zł"
+      },
+      "americano": {
+        "name": "Double americano (250 ml)",
+        "price": "14 zł"
+      },
+      "flatwhite": {
+        "name": "Flat white",
+        "price": "",
+        "desc": "małe 250 ml – 17 zł · duże 400 ml – 21 zł"
+      },
+      "cappuccino": {
+        "name": "Cappuccino",
+        "price": "",
+        "desc": "małe 250 ml – 14 zł · duże 400 ml – 17 zł"
+      },
+      "latte": {
+        "name": "Latte (300 ml)",
+        "price": "15 zł"
+      },
+      "iced": {
+        "name": "Kawa mrożona (400 ml)",
+        "price": "19 zł"
+      }
+    },
+    "tea": {
+      "selection": {
+        "name": "Herbata",
+        "price": "14 zł",
+        "desc": "czarna, zielona, biała, jaśminowa, mango-granat, owoce jagodowe, szarlotka, rooibos pomarańczowy, truskawkowa, mięta, mięta-mango"
+      },
+      "iced": {
+        "name": "Herbata mrożona",
+        "price": "20 zł",
+        "desc": "jaśminowa, mango-granat, owoce jagodowe, szarlotka, rooibos pomarańczowy, truskawkowa, mięta, mięta-mango"
+      },
+      "turmeric": {
+        "name": "Herbata z kurkumą",
+        "price": "19 zł",
+        "desc": "herbata, kurkuma, cytryna, imbir, miód"
+      },
+      "raspberry": {
+        "name": "Herbata z malinami",
+        "price": "19 zł",
+        "desc": "herbata, cytryna, miód, cynamon, puree malinowe"
+      }
+    },
+    "infusion": {
+      "her": {
+        "name": "Napar „Jej”",
+        "price": "19 zł",
+        "desc": "kurkuma, cynamon, goździki, suszone owoce, syrop z kwiatów bzu, limonka"
+      },
+      "his": {
+        "name": "Napar „Jego”",
+        "price": "19 zł",
+        "desc": "imbir, miód, rozmaryn, sok z cytryny, pomarańcza, cytryna"
+      },
+      "raspberry": {
+        "name": "Napar malinowy",
+        "price": "19 zł",
+        "desc": "puree malinowe, kardamon, rozmaryn, pomarańcza, miód"
+      },
+      "tamarind": {
+        "name": "Napar z tamaryndowca i chili",
+        "price": "19 zł",
+        "desc": "wyciąg z tamaryndowca, imbir, limonka, chili, pomarańcza, miód"
+      }
+    },
+    "drinks": {
+      "hot_chocolate": {
+        "name": "Gorąca czekolada z bitą śmietaną",
+        "price": "19 zł",
+        "desc": "czekolada, pianki marshmallow"
+      },
+      "milk_swap": {
+        "name": "Zamień mleko",
+        "price": "",
+        "desc": "bez laktozy lub roślinne: soja, migdał, kokos, owies – 3 zł · spienione mleko – 1 zł"
+      }
+    },
+    "cold": {
+      "perlage_300": {
+        "name": "Woda perlage 300 ml",
+        "price": "10 zł"
+      },
+      "perlage_700": {
+        "name": "Woda perlage 700 ml",
+        "price": "17 zł"
+      },
+      "water_300": {
+        "name": "Woda (niegazowana / gazowana) 300 ml",
+        "price": "8 zł"
+      },
+      "water_700": {
+        "name": "Woda (niegazowana / gazowana) 700 ml",
+        "price": "13 zł"
+      },
+      "coconut": {
+        "name": "Woda kokosowa 330 ml",
+        "price": "16 zł"
+      },
+      "lemonade": {
+        "name": "Lemoniada 400 ml",
+        "price": "20 zł",
+        "desc": "ogórkowo-bazyliowa, zielona herbata, marakuja, kwiat bzu, cytrynowa, lychee, rabarbar, malina, mango, yuzu"
+      },
+      "juice_fresh": {
+        "name": "Sok świeżo wyciskany 250 ml",
+        "price": "20 zł"
+      },
+      "juice": {
+        "name": "Sok owocowy 330 ml",
+        "price": "12 zł",
+        "desc": "jabłko, pomarańcza"
+      },
+      "on_lemon": {
+        "name": "On Lemon",
+        "price": "15 zł"
+      },
+      "to_nic": {
+        "name": "To Nic",
+        "price": "15 zł"
+      }
+    },
+    "matcha": {
+      "hot": {
+        "name": "Matcha tradycyjna na ciepło",
+        "price": "17 zł"
+      },
+      "tonic": {
+        "name": "Matcha tonic",
+        "price": "18 zł"
+      },
+      "iced": {
+        "name": "Matcha mrożona",
+        "price": "26 zł",
+        "desc": "mango, yuzu, ananas, żabikobaka, jagody, malina, marakuja"
+      },
+      "lemonade_bb": {
+        "name": "Lemoniada matcha borówka–kokos",
+        "price": "24 zł",
+        "desc": "matcha, woda kokosowa, puree borówkowe"
+      },
+      "lemonade_honey": {
+        "name": "Miód–limonka",
+        "price": "19 zł",
+        "desc": "matcha, woda, sok z limonki, miód"
+      },
+      "lemonade_orange": {
+        "name": "Pomarańcza",
+        "price": "19 zł",
+        "desc": "matcha, świeży sok pomarańczowy"
+      }
+    },
+    "beer": {
+      "za_miastem": {
+        "name": "Browar Za Miastem 0,5 l",
+        "price": "20 zł",
+        "desc": "zajrzyj do lodówki i wybierz swój smak"
+      },
+      "czech": {
+        "name": "Piwo czeskie 0,5 l",
+        "price": "20 zł"
+      },
+      "cieszyn": {
+        "name": "Cieszyn Lager 0,33 l",
+        "price": "16 zł"
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Same dobre rzeczy",
+    "title": "Galeria smaków",
+    "lead": "Śniadania, brunch i kawa — rzeczy z menu i baru.",
+    "photoDot": "Zdjęcie {{n}} z {{total}}",
+    "vibeBreakfast": "Śniadanie w Ona i On",
+    "vibeBurger": "Burger śniadaniowy w Ona i On",
+    "vibeDrinks": "Napoje w Ona i On"
+  },
+  "galleryAlt": {
+    "croissant": "Maślany croissant z espresso",
+    "shakshuka": "Szakszuka na patelni",
+    "drink": "Warstwowy napój kawowy na zimno",
+    "figToast": "Tost śniadaniowy z figą",
+    "cake": "Kawałek ciasta na talerzu",
+    "strawberryCake": "Ciasto z truskawkami",
+    "bagel": "Bajgiel z nadzieniem i dodatkami",
+    "twoBeverages": "Dwa kolorowe napoje w szklankach"
+  },
+  "gallery.capCroissantTitle": "Croissant i espresso",
+  "gallery.capCroissantSub": "Poranki, które pachną masłem.",
+  "gallery.capShakshukaTitle": "Szakszuka",
+  "gallery.capShakshukaSub": "Ciepły talerz pełen aromatu.",
+  "gallery.capDrinkTitle": "Orzeźwiająca kawa",
+  "gallery.capDrinkSub": "Lód, syrop owocowy, espresso.",
+  "gallery.capFigToastTitle": "Tost z figą",
+  "gallery.capFigToastSub": "Słodko-słony poranek na chrupiącym pieczywie.",
+  "gallery.capCakeTitle": "Ciasto z menu",
+  "gallery.capCakeSub": "Deser, który dobrze kończy wizytę.",
+  "gallery.capStrawberryCakeTitle": "Ciasto truskawkowe",
+  "gallery.capStrawberryCakeSub": "Sezonowy akcent i lekka słodycz.",
+  "gallery.capBagelTitle": "Bajgiel śniadaniowy",
+  "gallery.capBagelSub": "Soczyste nadzienie i świeże dodatki.",
+  "gallery.capTwoBeveragesTitle": "Napoje z baru",
+  "gallery.capTwoBeveragesSub": "Kolorowe miksy — idealne na lato.",
+  "about": {
+    "eyebrow": "Nasze miejsce",
+    "title": "O nas",
+    "tagline": "Przytulnie · uczciwie · lokalnie",
+    "altOwners": "Właściciele Ona i On",
+    "altGuests": "Goście przy stole w Ona i On",
+    "altOutside": "Ona i On — wejście na Jeżycach",
+    "photoDot": "Zdjęcie {{n}} z {{total}}"
+  },
+  "testimonials": {
+    "title": "Opinie",
+    "averageScore": "4,8",
+    "scoreSuffix": " na 5 gwiazdek",
+    "basedOn": "Na podstawie ",
+    "reviewCount": "1 524 opinie",
+    "fiveStarsAria": "Ocena 5 na 5 gwiazdek",
+    "carouselDots": "Wskaźniki opinii",
+    "carouselDot": "Opinia {{n}} z {{total}}",
+    "quote1": "Tu pachnie kawą od progu — croissant i flat white na poziomie.",
+    "quote2": "Szakszuka jak z moich wakacji — wracam na weekendowy brunch.",
+    "quote3": "Obsługa bez pośpiechu, idealnie na spotkanie z książką.",
+    "quote4": "Najlepsza kawa w okolicy — flat white i ciasto za każdym razem na poziomie.",
+    "quote5": "Spokój, przestrzeń i śniadanie przed pracą — dokładnie tego szukałem.",
+    "quote6": "Obsługa bez pośpiechu — jak kawowa chwila u znajomych.",
+    "quote7": "Weekendowy brunch to nasza tradycja — porcje szczodre i wyraziste smaki.",
+    "quote8": "Klimatyczny lokal i muzyka w tle — idealnie na kawę z przyjaciółmi.",
+    "quote9": "Szczególnie polecam szakszukę i domowe wypieki — wracam po więcej."
+  },
+  "location": {
+    "eyebrow": "Odwiedź nas",
+    "title": "Lokalizacja",
+    "line1": "Kraszewskiego 9",
+    "line2": "60-501 Poznań, Polska",
+    "mapIframeTitle": "Ona i On w Mapach Google",
+    "mapLink": "Otwórz miejsce w Mapach Google"
+  },
+  "contact": {
+    "eyebrow": "Napisz do nas",
+    "title": "Kontakt",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "social": "Social media",
+    "instagram": "Instagram · @onaion_jezyce",
+    "facebook": "Facebook",
+    "hours": "Godziny",
+    "dayMon": "Poniedziałek",
+    "dayTue": "Wtorek",
+    "dayWed": "Środa",
+    "dayThu": "Czwartek",
+    "dayFri": "Piątek",
+    "daySat": "Sobota",
+    "daySun": "Niedziela",
+    "hoursMon": "8:00–18:00",
+    "hoursTue": "8:00–18:00",
+    "hoursWed": "8:00–18:00",
+    "hoursThu": "8:00–18:00",
+    "hoursFri": "8:00–20:00",
+    "hoursSat": "9:00–22:00",
+    "hoursSun": "9:00–19:00",
+    "hoursWeekday": "8:00–19:00",
+    "hoursSunday": "9:00–19:00",
+    "hoursHolidayNote": "W święta godziny mogą być inne."
+  },
+  "footer": {
+    "tagline": "Z miłości do ludzi i jedzenia — śniadania przez cały dzień na Jeżycach.",
+    "contactHeading": "Kontakt",
+    "hoursHeading": "Godziny",
+    "hoursText": "Pn–Czw 8:00–18:00 · Pt 8:00–20:00 · Sob 9:00–22:00 · Nd 9:00–19:00",
+    "followHeading": "Obserwuj",
+    "instagram": "Instagram · @onaion_jezyce",
+    "facebook": "Facebook · Ona i On"
+  }
+}
